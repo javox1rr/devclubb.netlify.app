@@ -1,0 +1,998 @@
+@media (min-width: 1481px) {
+    .container
+    {
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 360px) and (max-width: 431px) {
+    .container {
+        max-width: 430px;
+        padding: 20px 20px;
+        overflow: hidden;
+    }
+    /* =======HEADER====== */
+    .container_header {
+        background: none;
+        background: url(src/dino\ 2.png) no-repeat;
+        background-size: 80px;
+        background-position: top 210px right 30px;
+    }
+    .container_header nav {
+        display: none;
+    }
+    .container_header .responsive_nav 
+    {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        display: block;
+        position: relative;
+    }
+    
+    .container_header .responsive_nav .responsive_btn 
+    {
+        background-color: #00EF60 ;
+        border: 1px solid #00EF60;
+        color: white;
+        border-radius: 5px;
+        padding: 0 8px;
+        font-size: 22px;
+        position: absolute;
+        top: 20px;
+        right: 0;
+    }
+    .container_header .responsive_nav .responsive_btn:hover 
+    {
+        background: none;
+        color: #00EF60;
+    }
+
+    .container_header .header_nav .close_btn
+    {
+        width: 40px;
+        left: 0;
+        top: 0;
+    }
+
+    .container_header .responsive_nav .header_nav
+    {
+        width: 102%;
+        height: auto;
+        background-color: #1B1B1B;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 0;
+        left: -1%;
+        z-index: 2;
+        transform-origin: top right;
+        transform: rotate(120deg);
+        opacity: 0;
+        transition: all 0.3s;
+    }
+    .container_header .responsive_nav .header_nav li
+    {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #00EF60;
+    }
+    .container_header .responsive_nav .header_nav li a 
+    {
+        display: block;
+        padding: 4px 0;
+    }
+    .container_header .responsive_nav .header_nav li:last-child
+    {
+        border: none;
+    }
+    .container_header .responsive_nav .header_nav li .btn 
+    {
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+    .container_header .header_body 
+    {
+        background: none;
+    }
+    
+    .container_header .header_body .main_img {
+        width: 90%;
+        margin-top: 40px;
+    }
+    .container_header .header_body h1 {
+        font-size: 20px;
+        line-height: 80px;
+        margin-left: 20px;
+    }
+    
+    /* =========ABOUT US=========== */
+    
+    .about_us {
+        margin-top: 10px;
+    }
+    .about_us h1,
+    .courses h1,
+    .services h1,
+    .blog h1,
+    .register h1 {
+        font-size: 35px;
+        margin-top: 20px;
+    }
+    
+    .about_us p {
+        font-size: 18px;
+        line-height: 30px;
+        padding: 0;
+        margin: 15px 0;
+    }
+    
+    /* =========COURSES======= */
+    
+    .courses {
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png), url(src/dino\ 4.png) ;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 20px bottom 430px, left 60px top 40px, right 100px top 500px;
+    }
+    
+    .courses_cards {
+        width: 100%;
+        margin-top: 30px;
+    }
+    
+    .courses_card {
+        margin-bottom: 40px;
+    }
+    
+    /* ============SERVICES=========== */
+    
+    .services {
+        width: 100%;
+        height: auto;
+        margin: auto;
+        margin-top: 20px;
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png), url(src/dino\ 4.png) ;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 60px bottom 400px, left 40px top 60px, right 90px top 480px;
+    }
+    
+    .services h1 {
+        margin-bottom: 20px;
+    }
+    .services_card {
+        width: 360px;
+        height: auto;
+        margin: 20px 0;
+        background-color: #1B1B1B;
+    }
+    
+    .services_card h2 {
+        font-size: 20px;
+        line-height: 35px;
+    }
+    
+    .services_card p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+    /* ===========BLOG=========== */
+    
+    .blog {
+        width: 100%;
+        margin-top: 20px;
+        overflow: hidden;
+    }
+    
+    .blog .blog_iframes {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        margin-top: 0px;
+    }
+    
+    .blog .blog_iframes .blog_iframe iframe {
+        width: 100%;
+        height: 200px;
+        margin-top: 20px;
+    }
+
+    @keyframes blog_nav_carousel {
+        100%
+        {
+            transform: translate(-165%);
+        }
+    }
+    
+    .blog nav ul {
+        margin-top: 40px;
+        margin-left: 20px;
+        gap: 0 30px;
+        animation: blog_nav_carousel 6s linear alternate infinite;
+
+    }
+    
+    .blog nav ul li a {
+        font-size: 26px;
+    }
+    
+    .blog nav ul li a img {
+        width: 25px;
+        margin-right: 5px;
+    }
+    
+    /* =======register========== */
+    .register {
+        margin-top: 40px;
+        padding-bottom: 20px;
+        background-image: url(src/lighting1.png), url(src/lighting2.png), url(src/dino\ 5.png);
+        background-repeat: no-repeat;
+        background-size: 40px, 40px, 80px;
+        background-position: right 0px top 100px, left 0px top 300px, right 60px bottom;
+    }
+    
+    .register_window {
+        width: 100%;
+        margin: 40px auto;
+        border-radius: 40px;
+        padding: 15px;
+    }
+    
+    .register_window form input,
+    .register_window form select {
+        width: 100%;
+        font-size: 20px;
+        line-height: 36px;
+        letter-spacing: 0px;
+        margin: 10px 0;
+    }
+    
+    .register_window form select {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .age {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .submit {
+        width: 60%;
+        margin-top: 20px;
+        height: 50px;
+        line-height: 0;
+    }
+    
+    #scrollTopBtn {
+        right: 20px;
+    }
+}
+
+@media (min-width: 431px) and (max-width: 820px) {
+    .container {
+        max-width: 820px;
+        padding: 20px 20px;
+        overflow: hidden;
+    }
+    /* =======HEADER====== */
+    .container_header {
+        background: none;
+        background: url(src/dino\ 2.png) no-repeat;
+        background-size: 80px;
+        background-position: top 210px right 30px;
+    }
+    .container_header nav {
+        display: none;
+    }
+    .container_header .responsive_nav 
+    {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        display: block;
+        background-color: #1B1B1B;
+    }
+    
+    .container_header .responsive_nav .responsive_btn 
+    {
+        background-color: #00EF60 ;
+        border: 1px solid #00EF60;
+        color: white;
+        border-radius: 5px;
+        padding: 0 8px;
+        font-size: 22px;
+        position: absolute;
+        top: 20px;
+        right: 0;
+    }
+    .container_header .responsive_nav .responsive_btn:hover 
+    {
+        background: none;
+        color: #00EF60;
+    }
+
+    .container_header .header_nav .close_btn
+    {
+        width: 40px;
+        left: 0;
+        top: 0;
+    }
+
+    .container_header .responsive_nav .header_nav
+    {
+        width: 102%;
+        height: auto;
+        background-color: #1B1B1B;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 0;
+        left: -1%;
+        z-index: 2;
+        transform-origin: top right;
+        transform: rotate(120deg);
+        opacity: 0;
+        transition: all 0.3s;
+    }
+    .container_header .responsive_nav .header_nav li
+    {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #00EF60;
+    }
+    .container_header .responsive_nav .header_nav li a 
+    {
+        display: block;
+        padding: 4px 0;
+    }
+    .container_header .responsive_nav .header_nav li:last-child
+    {
+        border: none;
+    }
+    .container_header .responsive_nav .header_nav li .btn 
+    {
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+    .container_header .header_body 
+    {
+        background: none;
+    }
+    
+    .container_header .header_body .main_img {
+        width: 90%;
+        margin-top: 40px;
+    }
+    .container_header .header_body h1 {
+        font-size: 20px;
+        line-height: 80px;
+        margin-left: 20px;
+    }
+    
+    /* =========ABOUT US=========== */
+    
+    .about_us {
+        margin-top: 10px;
+    }
+    .about_us h1,
+    .courses h1,
+    .services h1,
+    .blog h1,
+    .register h1 {
+        font-size: 35px;
+        margin-top: 20px;
+    }
+    
+    .about_us p {
+        font-size: 18px;
+        line-height: 30px;
+        padding: 0;
+        margin: 15px 0;
+    }
+    
+    /* =========COURSES======= */
+    
+    .courses {
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png), url(src/dino\ 4.png) ;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 20px bottom 430px, left 60px top 40px, right 100px top 500px;
+    }
+    
+    .courses_cards {
+        width: 100%;
+        margin-top: 30px;
+    }
+    
+    .courses_card {
+        margin-bottom: 40px;
+    }
+    
+    /* ============SERVICES=========== */
+    
+    .services {
+        width: 100%;
+        height: auto;
+        margin: auto;
+        margin-top: 20px;
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png), url(src/dino\ 4.png) ;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 60px bottom 400px, left 40px top 60px, right 90px top 480px;
+    }
+    
+    .services h1 {
+        margin-bottom: 20px;
+    }
+    .services_card {
+        width: 340px;
+        height: auto;
+        margin: 20px 0;
+        background-color: #1B1B1B;
+    }
+    
+    .services_card h2 {
+        font-size: 20px;
+        line-height: 35px;
+    }
+    
+    .services_card p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+    /* ===========BLOG=========== */
+    
+    .blog {
+        width: 100%;
+        margin-top: 20px;
+        overflow: hidden;
+    }
+    
+    .blog .blog_iframes {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        margin-top: 0px;
+
+    }
+    .blog .blog_iframes .blog_iframe
+    {
+        width: 70%;
+    }
+    .blog .blog_iframes .blog_iframe iframe {
+        width: 100%;
+        height: 200px;
+        margin-top: 20px;
+    }
+
+    @keyframes blog_nav_carousel {
+        100%
+        {
+            transform: translate(-165%);
+        }
+    }
+    
+    .blog nav ul {
+        margin-top: 40px;
+        margin-left: 20px;
+        gap: 0 30px;
+        animation: blog_nav_carousel 6s linear alternate infinite;
+
+    }
+    
+    .blog nav ul li a {
+        font-size: 26px;
+    }
+    
+    .blog nav ul li a img {
+        width: 25px;
+        margin-right: 5px;
+    }
+    
+    /* =======register========== */
+    .register {
+        margin-top: 40px;
+        padding-bottom: 20px;
+        background-image: url(src/lighting1.png), url(src/lighting2.png), url(src/dino\ 5.png);
+        background-repeat: no-repeat;
+        background-size: 40px, 40px, 80px;
+        background-position: right 0px top 100px, left 0px top 300px, right 60px bottom;
+    }
+    
+    .register_window {
+        width: 100%;
+        margin: 40px auto;
+        border-radius: 40px;
+        padding: 15px;
+    }
+    
+    .register_window form input,
+    .register_window form select {
+        width: 100%;
+        font-size: 20px;
+        line-height: 36px;
+        letter-spacing: 0px;
+        margin: 10px 0;
+    }
+    
+    .register_window form select {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .age {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .submit {
+        width: 60%;
+        margin-top: 20px;
+        height: 50px;
+        line-height: 0;
+    }
+    
+    #scrollTopBtn {
+        right: 20px;
+    }
+}
+
+@media (min-width: 820px) and (max-width: 1025px) {
+    .container {
+        max-width: 1025px;
+        padding: 40px 40px;
+    }
+    /* =======HEADER====== */
+    .container_header nav {
+        display: none;
+    }
+    .container_header .responsive_nav 
+    {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        display: block;
+        background-color: #1B1B1B;
+    }
+    
+    .container_header .responsive_nav .responsive_btn 
+    {
+        background-color: #00EF60 ;
+        border: 1px solid #00EF60;
+        color: white;
+        border-radius: 5px;
+        padding: 0 8px;
+        font-size: 22px;
+        position: absolute;
+        top: 20px;
+        right: 0;
+    }
+    .container_header .responsive_nav .responsive_btn:hover 
+    {
+        background: none;
+        color: #00EF60;
+    }
+
+    .container_header .header_nav .close_btn
+    {
+        width: 40px;
+        left: 0;
+        top: 0;
+    }
+
+    .container_header .responsive_nav .header_nav
+    {
+        width: 102%;
+        height: auto;
+        background-color: #1B1B1B;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 0;
+        left: -1%;
+        z-index: 2;
+        transform-origin: top right;
+        transform: rotate(120deg);
+        opacity: 0;
+        transition: all 0.3s;
+    }
+    .container_header .responsive_nav .header_nav li
+    {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #00EF60;
+    }
+    .container_header .responsive_nav .header_nav li a 
+    {
+        display: block;
+        padding: 4px 0;
+    }
+    .container_header .responsive_nav .header_nav li:last-child
+    {
+        border: none;
+    }
+    .container_header .responsive_nav .header_nav li .btn 
+    {
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+    .container_header .header_body 
+    {
+        background: none;
+    }
+    
+    .container_header .header_body .main_img {
+        width: 90%;
+        margin-top: 40px;
+    }
+    .container_header .header_body h1 {
+        font-size: 30px;
+        line-height: 80px;
+        margin-left: 20px;
+    }
+    
+    /* =========ABOUT US=========== */
+    
+    .about_us {
+        margin-top: 10px;
+    }
+    .about_us h1,
+    .courses h1,
+    .services h1,
+    .blog h1,
+    .register h1 {
+        font-size: 35px;
+        margin-top: 20px;
+    }
+    
+    .about_us p {
+        font-size: 18px;
+        line-height: 30px;
+        padding: 0;
+        margin: 20px 0;
+    }
+    
+    /* =========COURSES======= */
+    
+    .courses {
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png), url(src/dino\ 4.png) ;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 20px bottom 430px, left 60px top 40px, right 100px top 500px;
+    }
+    
+    .courses_cards {
+        width: 100%;
+        margin-top: 30px;
+    }
+    
+    .courses_card {
+        margin-bottom: 40px;
+    }
+    
+    /* ============SERVICES=========== */
+    
+    .services {
+        width: 100%;
+        height: auto;
+        margin: auto;
+        margin-top: 20px;
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png), url(src/dino\ 4.png) ;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 60px bottom 400px, left 40px top 60px, right 90px top 480px;
+    }
+    
+    .services h1 {
+        margin-bottom: 20px;
+    }
+    .services_card {
+        width: 340px;
+        height: auto;
+        margin: 20px 0;
+        background-color: #1B1B1B;
+    }
+    
+    .services_card h2 {
+        font-size: 20px;
+        line-height: 35px;
+    }
+    
+    .services_card p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+    /* ===========BLOG=========== */
+    
+    .blog {
+        width: 100%;
+        margin-top: 20px;
+        overflow: hidden;
+    }
+    
+    .blog .blog_iframes {
+        flex-direction: row;
+        align-items: center;
+        gap: 0;
+        margin-top: 0px;
+
+    }
+    .blog .blog_iframes .blog_iframe
+    {
+        width: 48%;
+    }
+    .blog .blog_iframes .blog_iframe iframe {
+        width: 100%;
+        height: 200px;
+        margin-top: 20px;
+    }
+
+    @keyframes blog_nav_carousel {
+        100%
+        {
+            transform: translate(-165%);
+        }
+    }
+    
+    .blog nav ul {
+        margin-top: 40px;
+        margin-left: 20px;
+        gap: 0 30px;
+        animation: blog_nav_carousel 6s linear alternate infinite;
+
+    }
+    
+    .blog nav ul li a {
+        font-size: 26px;
+    }
+    
+    .blog nav ul li a img {
+        width: 25px;
+        margin-right: 5px;
+    }
+    
+    /* =======register========== */
+    .register {
+        margin-top: 40px;
+        padding-bottom: 20px;
+        background-image: url(src/lighting1.png), url(src/lighting2.png), url(src/dino\ 5.png);
+        background-repeat: no-repeat;
+        background-size: 80px, 80px, 120px;
+        background-position: right 0px top 100px, left 0px top 300px, right 60px bottom;
+    }
+    
+    .register_window {
+        width: 60%;
+        margin: 40px auto;
+        border-radius: 40px;
+        padding: 15px;
+    }
+    
+    .register_window form input,
+    .register_window form select {
+        width: 100%;
+        font-size: 20px;
+        line-height: 36px;
+        letter-spacing: 0px;
+        margin: 10px 0;
+    }
+    
+    .register_window form select {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .age {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .submit {
+        width: 60%;
+        margin-top: 20px;
+        height: 50px;
+        line-height: 0;
+    }
+    
+    #scrollTopBtn {
+        right: 20px;
+    }
+}
+
+@media (min-width: 1025px) and (max-width: 1360px) {
+    .container {
+        max-width: 1360px;
+        padding: 60px 80px;
+    }
+    /* =======HEADER====== */
+    .container_header nav {
+        display: flex;
+    }
+    .container_header .responsive_nav 
+    {
+        display: none;
+    }
+
+    .container_header .header_body 
+    {
+        background: none;
+    }
+    
+    .container_header .header_body .main_img {
+        width: 90%;
+        margin-top: 40px;
+    }
+    .container_header .header_body h1 {
+        font-size: 30px;
+        line-height: 80px;
+        margin-left: 20px;
+    }
+    
+    /* =========ABOUT US=========== */
+    
+    .about_us {
+        margin-top: 10px;
+    }
+    .about_us h1,
+    .courses h1,
+    .services h1,
+    .blog h1,
+    .register h1 {
+        font-size: 35px;
+        margin-top: 20px;
+    }
+    
+    .about_us p {
+        font-size: 18px;
+        line-height: 30px;
+        padding: 0;
+        margin: 20px 0;
+    }
+    
+    /* =========COURSES======= */
+    
+    .courses {
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png);
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 20px bottom 430px, left 60px top 40px, right 100px top 500px;
+    }
+    
+    .courses_cards {
+        width: 100%;
+        margin-top: 30px;
+        gap: 8px;
+    }
+    
+    .courses_card {
+        margin-bottom: 40px;
+    }
+    
+    /* ============SERVICES=========== */
+    
+    .services {
+        width: 100%;
+        height: auto;
+        margin: auto;
+        margin-top: 20px;
+        background: url(src/dino\ 4.png),url(src/dino\ 3.png), url(src/dino\ 4.png) ;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        background-position: right 60px bottom 400px, left 40px top 60px, right 90px top 480px;
+    }
+    
+    .services h1 {
+        margin-bottom: 20px;
+    }
+    .services_card {
+        width: 340px;
+        height: auto;
+        margin: 20px 0;
+        background-color: #1B1B1B;
+    }
+    
+    .services_card h2 {
+        font-size: 20px;
+        line-height: 35px;
+    }
+    
+    .services_card p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+    /* ===========BLOG=========== */
+    
+    .blog {
+        width: 100%;
+        margin-top: 20px;
+        overflow: hidden;
+    }
+    
+    .blog .blog_iframes {
+        flex-direction: row;
+        align-items: center;
+        gap: 0;
+        margin-top: 0px;
+
+    }
+    .blog .blog_iframes .blog_iframe
+    {
+        width: 48%;
+    }
+    .blog .blog_iframes .blog_iframe iframe {
+        width: 100%;
+        height: 250px;
+        margin-top: 20px;
+    }
+
+    @keyframes blog_nav_carousel {
+        100%
+        {
+            transform: translate(-165%);
+        }
+    }
+    
+    .blog nav ul {
+        margin-top: 40px;
+        margin-left: 20px;
+        gap: 0 30px;
+        animation: blog_nav_carousel 6s linear alternate infinite;
+
+    }
+    
+    .blog nav ul li a {
+        font-size: 26px;
+    }
+    
+    .blog nav ul li a img {
+        width: 25px;
+        margin-right: 5px;
+    }
+    
+    /* =======register========== */
+    .register {
+        margin-top: 40px;
+        padding-bottom: 20px;
+        background-image: url(src/lighting1.png), url(src/lighting2.png), url(src/dino\ 5.png);
+        background-repeat: no-repeat;
+        background-size: 80px, 80px, 120px;
+        background-position: right 0px top 100px, left 0px top 300px, right 60px bottom;
+    }
+    
+    .register_window {
+        width: 60%;
+        margin: 40px auto;
+        border-radius: 40px;
+        padding: 15px;
+    }
+    
+    .register_window form input,
+    .register_window form select {
+        width: 100%;
+        font-size: 20px;
+        line-height: 36px;
+        letter-spacing: 0px;
+        margin: 10px 0;
+    }
+    
+    .register_window form select {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .age {
+        background-position: right 20px center;
+    }
+    
+    .register_window form .submit {
+        width: 60%;
+        margin-top: 20px;
+        height: 50px;
+        line-height: 0;
+    }
+    
+    #scrollTopBtn {
+        right: 20px;
+    }
+}
+
+
